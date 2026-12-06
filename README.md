@@ -52,12 +52,4 @@ I'm a Computer Science student passionate about cybersecurity, network security,
 - Build practical projects and security labs.
 - Keep growing as a Computer Science student and future security professional.
 
-## GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jana-moustafa&show_icons=true&hide_border=true&theme=default" alt="Jana's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jana-moustafa&layout=compact&hide_border=true&theme=default" alt="Top languages" />
-</p>
----
-
-*Learning, exploring, and growing one step at a time.*

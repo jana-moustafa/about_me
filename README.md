@@ -1,16 +1,15 @@
 # Jana Moustafa
 
-### Computer Science Student | Aspiring SOC Analyst
+### Software Engineer | Aspiring SOC Analyst
 
 Welcome to my GitHub profile.
 
-I'm a Computer Science student passionate about cybersecurity, network security, and software development. I enjoy exploring new technologies, solving technical challenges, and continuously developing my skills through hands-on practice.
+I'm a Software Engineer passionate about cybersecurity, network security, and software development. I enjoy exploring new technologies, solving technical challenges, and continuously developing my skills through hands-on practice.
 
 ---
 
 ## About Me
 
-- Computer Science student at the Faculty of Science.
 - Interested in Cybersecurity and Security Operations Center (SOC).
 - Building practical knowledge in Blue Team operations and threat detection.
 - Exploring Frontend Development and UI/UX Design.
@@ -50,6 +49,6 @@ I'm a Computer Science student passionate about cybersecurity, network security,
 - Gain more hands-on experience with SIEM tools.
 - Participate in cybersecurity competitions and CTFs.
 - Build practical projects and security labs.
-- Keep growing as a Computer Science student and future security professional.
+
 
 
